@@ -1,14 +1,277 @@
 <!doctype html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f1f9ff"><title>Wasserwelt – Don Rashid School</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f1f9ff;color:#17344d;font:17px/1.5 system-ui,-apple-system,sans-serif}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,input:focus-visible{outline:3px solid #e78a14;outline-offset:3px}header{max-width:900px;margin:auto;padding:18px 18px 8px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:12px;font-weight:800;letter-spacing:2px;color:#27728a}.stars{background:#fff6d5;border:1px solid #f6d674;padding:8px 15px;border-radius:30px;font-weight:800;white-space:nowrap}main{max-width:900px;margin:auto;padding:12px 16px 45px}.hero{background:linear-gradient(120deg,#c6f1ff,#d5f9e8);border-radius:28px;padding:24px;position:relative;overflow:hidden}.hero h1{font-size:clamp(31px,7vw,48px);line-height:1.05;letter-spacing:-1.6px;margin:7px 0 12px}.hero p{max-width:520px;margin:0}.hero .drop{font-size:64px;float:right;margin-left:8px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.tabs button{background:white;border:2px solid #d7e8f2;border-radius:16px;padding:13px 4px;color:#23445f;font-weight:800;font-size:clamp(13px,3.5vw,17px)}.tabs button[aria-selected=true]{background:#176b9d;color:#fff;border-color:#176b9d}.panel{background:white;border:1px solid #dcebf3;border-radius:24px;padding:clamp(16px,4vw,30px);box-shadow:0 8px 24px #2455730a}h2{font-size:25px;line-height:1.2;margin:0 0 10px}h3{font-size:20px;margin:0 0 8px}p{margin:8px 0 16px}.sub{color:#4c6b7d;font-size:15px}.units,.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.units button,.choices button,.level button{border:2px solid #d4e5ef;background:#f8fcff;border-radius:14px;color:#17344d;padding:13px 5px;font-weight:800;min-height:55px}.units button[aria-pressed=true],.level button[aria-pressed=true]{border-color:#177cac;background:#dcf4ff}.units small{display:block;font-size:11px;font-weight:600}.vessels{display:flex;justify-content:center;align-items:end;gap:24px;padding:20px 0 8px;flex-wrap:wrap}.vessel{text-align:center;min-width:108px}.cup{width:110px;height:180px;position:relative;border:3px solid #4f8199;border-top:0;border-radius:0 0 18px 18px;overflow:hidden;background:#f3fbff;margin:auto}.water{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(135deg,#70d8f8,#1797d7);height:0;transition:height .35s ease}.ticks{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none;padding:1px 0 8px}.ticks i{border-top:2px solid #4d829b;width:18px;display:block;position:relative}.ticks i:nth-child(5n+1){width:31px}.cup .amount{position:absolute;inset:0;display:grid;place-content:center;font-size:17px;font-weight:900;color:#143c55;text-shadow:0 0 6px white}.segments{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;max-width:270px;margin:0 auto}.segment{height:35px;border:2px solid #9bc4d9;border-radius:7px;background:#eef9ff}.segment.filled{background:#39b8ed;border-color:#1679ac}.equation{font-size:clamp(21px,5vw,30px);font-weight:900;text-align:center;background:#eef9ff;padding:14px;border-radius:15px;margin:14px 0}.ladder{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;font-weight:800;font-size:17px;margin:14px 0}.ladder span{background:#e5f5ff;padding:7px 10px;border-radius:9px}.ladder small{font-size:12px;color:#44657a}.tip{background:#fff4d6;border-radius:13px;padding:12px 14px;font-size:15px;margin:12px 0}.primary,.secondary,.pour{border:0;border-radius:14px;padding:13px 19px;font-weight:800;min-height:48px}.primary{background:#176b9d;color:white}.secondary{background:#e7f2f8;color:#184c69}.actions{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0 0}.level{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.level button{flex:1;padding:9px;min-height:45px;font-size:14px}.question{font-size:clamp(25px,7vw,42px);font-weight:900;text-align:center;padding:20px 0}.choices{grid-template-columns:repeat(2,1fr)}.choices button{font-size:23px;min-height:65px}.choices button.correct{background:#dcf7df;border-color:#218a4d}.choices button.wrong{background:#fff1dd;border-color:#c77d23}.feedback{min-height:60px;padding:12px 0;font-weight:700}.progress{height:10px;background:#e4eef4;border-radius:12px;overflow:hidden}.progress div{background:#37b77a;height:100%;transition:width .3s}.pour-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.pour{background:#e1f4ff;color:#16577c;border:2px solid #abd9ef}.target{text-align:center;font-size:22px;font-weight:900}.game-vessels{display:flex;justify-content:center;gap:27px;align-items:end;margin:18px 0}.footer{text-align:center;font-size:12px;color:#526f80;margin-top:22px} [hidden]{display:none!important}@media(prefers-reduced-motion:reduce){*{transition:none!important}}@media(max-width:370px){.cup{width:88px;height:150px}.game-vessels{gap:12px}.hero{padding:18px}.hero .drop{font-size:48px}}
-</style></head><body><header><div><div class="brand">DON RASHID SCHOOL</div><strong>Mathe-Abenteuer</strong></div><div class="stars" aria-live="polite">⭐ <span id="stars">0</span></div></header><main><section class="hero"><span class="drop" aria-hidden="true">💧</span><div class="brand">MISSION 01 · MENGEN</div><h1>Die Wasserwelt</h1><p>Wie viel passt in ein Glas, eine Flasche oder einen Krug? Entdecke Liter und ihre kleinen Geschwister!</p></section><nav class="tabs" aria-label="Lernbereiche"><button data-tab="learn" aria-selected="true">📘 Lernen</button><button data-tab="quiz" aria-selected="false">🎯 Üben</button><button data-tab="game" aria-selected="false">🧪 Spielen</button></nav>
-<section class="panel" id="learn"><h2>1. Schau genau hin!</h2><p>Eine grosse Wasserflasche enthält 1 Liter. Tippe auf eine Einheit und entdecke, wie viel sie bedeutet.</p><div class="units" id="units"><button data-unit="l" aria-pressed="true">l<small>Liter</small></button><button data-unit="dl" aria-pressed="false">dl<small>Deziliter</small></button><button data-unit="cl" aria-pressed="false">cl<small>Zentiliter</small></button><button data-unit="ml" aria-pressed="false">ml<small>Milliliter</small></button></div><div class="vessels"><div class="vessel"><div class="cup"><div class="water" style="height:100%"></div><div class="ticks"></div><span class="amount">1 l</span></div><strong>Ganze Flasche</strong></div><div class="vessel"><div class="cup"><div class="water" id="unitWater"></div><div class="ticks"></div><span class="amount" id="unitAmount"></span></div><strong id="unitName"></strong></div></div><div class="equation" id="unitEq"></div><div class="tip" id="unitTip"></div><h3>Teile einen Liter in 10 gleiche Teile</h3><div class="segments" id="segments" aria-label="Zehn gleich grosse Teile"></div><p class="sub" id="segmentText"></p><div class="equation">1 l = 10 dl = 100 cl = 1000 ml</div><h3>Der Umrechnungs-Trick</h3><div class="ladder"><span>l</span><small>×10 →</small><span>dl</span><small>×10 →</small><span>cl</span><small>×10 →</small><span>ml</span></div><p>Gehst du nach rechts, werden die Zahlen grösser. Gehst du zurück nach links, teilst du bei jedem Schritt durch 10. Die Wassermenge bleibt gleich!</p><button class="primary" data-go="quiz">Jetzt ausprobieren →</button></section>
-<section class="panel" id="quiz" hidden><h2>2. Werde Mengen-Profi!</h2><p>Wähle die richtige Zahl. Du kannst so oft probieren, wie du willst.</p><div class="level" aria-label="Schwierigkeit"><button data-level="0" aria-pressed="true">Leicht</button><button data-level="1" aria-pressed="false">Mittel</button><button data-level="2" aria-pressed="false">Profi</button></div><p class="sub" id="qProgress"></p><div class="progress"><div id="qBar"></div></div><div id="qBody"><div class="question" id="question"></div><div class="choices" id="choices"></div><div class="feedback" id="qFeedback" aria-live="polite"></div><div class="actions"><button class="secondary" id="hint">💡 Tipp</button><button class="primary" id="next" hidden>Weiter →</button></div></div><div id="qDone" hidden><div class="question">🏆 Geschafft!</div><p>Du hast zehn Aufgaben gelöst. Jede Übung macht dich besser!</p><button class="primary" id="again">Neue Runde</button></div></section>
-<section class="panel" id="game" hidden><h2>3. Das Wasserlabor</h2><p>Fülle den Krug genau bis zur gewünschten Menge. Verschiedene Einheiten ergeben zusammen dein Ziel.</p><div class="target" id="target"></div><div class="game-vessels"><div class="vessel"><div class="cup"><div class="water" id="targetWater"></div><div class="ticks"></div><span class="amount" id="targetAmount"></span></div><strong>Ziel</strong></div><div class="vessel"><div class="cup"><div class="water" id="gameWater"></div><div class="ticks"></div><span class="amount" id="gameAmount"></span></div><strong>Dein Krug</strong></div></div><div class="pour-grid" id="pour"><button class="pour" data-pour="1000">+ 1 l</button><button class="pour" data-pour="100">+ 1 dl</button><button class="pour" data-pour="10">+ 1 cl</button><button class="pour" data-pour="1">+ 1 ml</button></div><div class="feedback" id="gameFeedback" aria-live="polite"></div><div class="actions"><button class="secondary" id="empty">Krug leeren</button><button class="primary" id="newTarget" hidden>Neue Mission →</button></div><div class="tip">💡 Denk daran: 1 dl sind 100 ml. 1 cl sind 10 ml.</div></section><footer class="footer">Ohne Werbung · Ohne Anmeldung · Dein Sternestand bleibt auf diesem Gerät.</footer></main>
+.menu,summary{border:0;background:transparent;color:#175a80;padding:9px 0;font-size:16px;font-weight:800;cursor:pointer;min-height:44px}
+.panel{margin-bottom:16px;overflow-wrap:anywhere}
+#library button{margin:4px 3px 4px 0}
+#shelf>div{display:flex;align-items:center;gap:4px}
+#shelf button:first-child{flex:1;text-align:left}
+input{padding:12px;width:100%;border-radius:12px;border:2px solid #bddbea;color:inherit;margin:4px 0 10px}
+form,details{border-top:1px solid #dcebf3;margin-top:18px;padding-top:12px}
+fieldset{border:0;background:#f1f9ff;border-radius:16px;margin:10px 0;min-width:0}
+.level{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));margin:0 0 15px}
+.level button{font-size:15px;padding:9px 4px}
+.level button[aria-pressed=true]{box-shadow:inset 0 -3px #147fa7}
+#types button[aria-pressed=true],#games button[aria-pressed=true]{background:#d7faec;border-color:#13896c;box-shadow:inset 0 -3px #13896c}
+#counts,.line{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-weight:750;font-size:15px}
+.line{padding:12px 0;border-bottom:1px solid #dcebf3}
+#counts{color:#215d72}
+#question{font-size:clamp(23px,4vw,34px);line-height:1.25}
+.choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices button{font-size:clamp(17px,4vw,22px);overflow-wrap:anywhere;min-width:0}
+#extra .choices button{font-size:17px}
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.deck button{background:linear-gradient(145deg,#247eab,#115483);min-height:78px;border:0;color:white;font-size:20px;border-radius:15px;font-weight:800;overflow-wrap:anywhere}
+.deck .face{background:#dcf4ff;color:#17344d;font-size:16px;box-shadow:inset 0 0 0 2px #3c9acb}
+.deck .matched{background:#cefae6;box-shadow:none;color:#175844}
+.deck button:disabled,.choices button:disabled{opacity:1}
+#lab,.stage{background:linear-gradient(135deg,#e8f8ff,#e6fbef);border-radius:20px;padding:18px;margin:12px 0;text-align:center}
+#lab .equation{background:white}
+.glasses{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px auto;max-width:350px}
+.glasses i{height:48px;border:2px solid #5996ac;border-top:0;border-radius:0 0 12px 12px;background:#fff}
+.glasses i.on{background:linear-gradient(#fff 8%,#67defc 8%,#158bd1)}
+#lab input{accent-color:#1178aa;padding:0;height:32px}
+button:active:not(:disabled){transform:scale(.97)}
+@keyframes pop{50%{transform:scale(1.1)}}
+@media(prefers-reduced-motion:no-preference){.matched,.correct,.on{animation:pop .32s ease-out}}
+@media(max-width:540px){.hero{padding:17px}.hero .drop{font-size:46px}.hero p{font-size:15px;margin-bottom:0}.tabs{margin:12px 0}.level{grid-template-columns:repeat(3,minmax(0,1fr))}#modes,#games{grid-template-columns:1fr 1fr}.level button{font-size:14px}.vessels{gap:7px}.units small{font-size:10px}.units button{padding:9px 1px}.panel{padding:14px}.deck{gap:5px}.brand{letter-spacing:1.3px}}
+</style></head><body><header><div><div class="brand">DON RASHID SCHOOL</div><button class="menu" id="topics" aria-expanded="false">📚 Meine Themen ▾</button></div><div class="stars" aria-live="polite">⭐ <span id="stars">0</span></div></header><main>
+<div id="warning" hidden class="tip" role="alert">Dein Browser kann den Fortschritt gerade nicht speichern.</div>
+<section id="library" hidden class="panel">
+<h2>Was lernst du gerade?</h2><div id="shelf"></div>
+<button class="secondary" id="add">＋ Thema hinzufügen</button>
+<form id="editor" hidden><h3>Eigene Lernkarten</h3>
+<label>Thema<input id="name" required maxlength="45" placeholder="z. B. Das kleine Einmaleins"></label>
+<p class="sub">Schreib mindestens zwei Karten mit verschiedenen Fragen und Antworten. Die Karten bleiben in diesem Browser.</p>
+<div id="rows"></div><button type="button" class="secondary" id="more">＋ Karte</button>
+<p id="error" role="alert"></p><button class="primary">Speichern</button> <button type="button" class="secondary" id="cancel">Abbrechen</button></form></section><section class="hero"><span class="drop" aria-hidden="true">💧</span><div class="brand">MISSION 01 · MENGEN</div><h1>Die Wasserwelt</h1><p>Wie viel passt in ein Glas, eine Flasche oder einen Krug? Entdecke Liter und ihre kleinen Geschwister!</p></section><nav class="tabs" aria-label="Lernbereiche"><button data-tab="learn" aria-selected="true">📘 Lernen</button><button data-tab="quiz" aria-selected="false">🎯 Üben</button><button data-tab="game" aria-selected="false">🧪 Spielen</button></nav>
+<section class="panel" id="learn"><div class="level" id="lessons"></div><div id="basic"><h2>Schau genau hin!</h2><p>Eine grosse Wasserflasche enthält 1 Liter. Tippe auf eine Einheit und entdecke, wie viel sie bedeutet.</p><div class="units" id="units"><button data-unit="l" aria-pressed="true">l<small>Liter</small></button><button data-unit="dl" aria-pressed="false">dl<small>Deziliter</small></button><button data-unit="cl" aria-pressed="false">cl<small>Zentiliter</small></button><button data-unit="ml" aria-pressed="false">ml<small>Milliliter</small></button></div><div class="vessels"><div class="vessel"><div class="cup"><div class="water" style="height:100%"></div><div class="ticks"></div><span class="amount">1 l</span></div><strong>Ganze Flasche</strong></div><div class="vessel"><div class="cup"><div class="water" id="unitWater"></div><div class="ticks"></div><span class="amount" id="unitAmount"></span></div><strong id="unitName"></strong></div></div><div class="equation" id="unitEq"></div><div class="tip" id="unitTip"></div><h3>Teile einen Liter in 10 gleiche Teile</h3><div class="segments" id="segments" aria-label="Zehn gleich grosse Teile"></div><p class="sub" id="segmentText"></p><div class="equation">1 l = 10 dl = 100 cl = 1000 ml</div><h3>Der Umrechnungs-Trick</h3><div class="ladder"><span>l</span><small>×10 →</small><span>dl</span><small>×10 →</small><span>cl</span><small>×10 →</small><span>ml</span></div><p>Gehst du nach rechts, werden die Zahlen grösser. Gehst du zurück nach links, teilst du bei jedem Schritt durch 10. Die Wassermenge bleibt gleich!</p><div class="stage"><h3>Wie viele ml sind 2 dl?</h3><div class="equation" id="steps">2 dl</div><button class="secondary" id="step">Erster Schritt →</button></div></div><div id="lab" hidden></div><button class="primary" data-go="quiz">Jetzt ausprobieren →</button></section>
+<section class="panel" id="quiz" hidden><h2>Deine Übungsrunde</h2><div id="modes" class="level"></div><div id="types" class="level"></div><p class="sub" id="rules"></p><div class="level" aria-label="Schwierigkeit"><button data-level="0" aria-pressed="true">Leicht</button><button data-level="1" aria-pressed="false">Mittel</button><button data-level="2" aria-pressed="false">Profi</button></div><div id="counts"></div><p class="sub" id="qProgress"></p><div class="progress"><div id="qBar"></div></div><div id="qBody"><div class="question" id="question"></div><div class="choices" id="choices"></div><div class="feedback" id="qFeedback" aria-live="polite"></div><div class="actions"><button class="secondary" id="hint">💡 Tipp</button><button class="primary" id="next" hidden>Weiter →</button></div></div><div id="qDone" hidden aria-live="polite"></div><details id="scores"><summary>🏆 Meine Rangliste</summary><div id="table"></div></details></section>
+<section class="panel" id="game" hidden><h2>Deine Spielwelt</h2><div class="level" id="games"></div><div id="extra"></div><div id="jug"><p>Fülle den Krug genau bis zur gewünschten Menge. Verschiedene Einheiten ergeben zusammen dein Ziel.</p><div class="target" id="target"></div><div class="game-vessels"><div class="vessel"><div class="cup"><div class="water" id="targetWater"></div><div class="ticks"></div><span class="amount" id="targetAmount"></span></div><strong>Ziel</strong></div><div class="vessel"><div class="cup"><div class="water" id="gameWater"></div><div class="ticks"></div><span class="amount" id="gameAmount"></span></div><strong>Dein Krug</strong></div></div><div class="pour-grid" id="pour"><button class="pour" data-pour="1000">+ 1 l</button><button class="pour" data-pour="100">+ 1 dl</button><button class="pour" data-pour="10">+ 1 cl</button><button class="pour" data-pour="1">+ 1 ml</button></div><div class="feedback" id="gameFeedback" aria-live="polite"></div><div class="actions"><button class="secondary" id="empty">Krug leeren</button><button class="primary" id="newTarget" hidden>Neue Mission →</button></div><div class="tip">💡 Denk daran: 1 dl sind 100 ml. 1 cl sind 10 ml.</div></div></section><footer class="footer">Ohne Werbung · Ohne Anmeldung · Sterne, Themen und Ergebnisse bleiben in diesem Browser.</footer></main>
 <script>
-'use strict';const $=id=>document.getElementById(id), units=['l','dl','cl','ml'], factors=[1000,100,10,1], names=['Liter','Deziliter','Zentiliter','Milliliter'];function convert(n,from,to){return n*factors[units.indexOf(from)]/factors[units.indexOf(to)]}function fmt(n){return String(n).replace('.',',')}let stars=0;try{stars=Math.max(0,Number(localStorage.getItem('waterworld-stars'))||0)}catch(e){}$('stars').textContent=stars;function award(){stars++;$('stars').textContent=stars;try{localStorage.setItem('waterworld-stars',stars)}catch(e){}}
+'use strict';const $=id=>document.getElementById(id), units=['l','dl','cl','ml'], factors=[1000,100,10,1], names=['Liter','Deziliter','Zentiliter','Milliliter'];function convert(n,from,to){return n*factors[units.indexOf(from)]/factors[units.indexOf(to)]}function fmt(n){return String(+n.toFixed(6)).replace('.',',')}let stars=0;try{stars=Math.max(0,Number(localStorage.getItem('waterworld-stars'))||0)}catch(e){}$('stars').textContent=stars;function award(){stars++;$('stars').textContent=stars;try{localStorage.setItem('waterworld-stars',stars)}catch(e){}}
 function tab(name){for(const x of ['learn','quiz','game']){$(x).hidden=x!==name}document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===name)))}document.querySelectorAll('[data-tab],[data-go]').forEach(b=>b.onclick=()=>{tab(b.dataset.tab||b.dataset.go);if(b.dataset.go)window.scrollTo({top:0,behavior:'smooth'})});document.querySelectorAll('.ticks').forEach(t=>{for(let i=0;i<10;i++)t.append(document.createElement('i'))});
 const details=[['1 l = 1000 ml','Ein Liter füllt die ganze Flasche.'],['1 dl = 100 ml','10 Deziliter füllen einen Liter. Ein Deziliter ist ein Zehntel der Flasche.'],['1 cl = 10 ml','100 Zentiliter füllen einen Liter. 10 Zentiliter ergeben 1 Deziliter.'],['1 ml = 0,001 l','1000 Milliliter füllen einen Liter. Ein Milliliter ist eine sehr kleine Menge.']];let parts=0;function drawParts(){const s=$('segments');s.textContent='';for(let i=0;i<10;i++){const b=document.createElement('button');b.className='segment'+(i<parts?' filled':'');b.setAttribute('aria-label',`${i+1} Deziliter auswählen`);b.onclick=()=>{parts=parts===i+1?0:i+1;drawParts()};s.append(b)}$('segmentText').textContent=`${parts} von 10 Teilen = ${parts} dl = ${parts*100} ml. Tippe auf ein Kästchen!`}
 function selectUnit(u){let i=units.indexOf(u);document.querySelectorAll('[data-unit]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.unit===u)));$('unitWater').style.height=factors[i]/10+'%';$('unitAmount').textContent='1 '+u;$('unitName').textContent='1 '+names[i];$('unitEq').textContent=details[i][0];$('unitTip').textContent=details[i][1]+(i>=2?' Der Wasserstand ist deshalb kaum sichtbar.':'');}document.querySelectorAll('[data-unit]').forEach(b=>b.onclick=()=>selectUnit(b.dataset.unit));selectUnit('l');drawParts();
-const banks=[[[1,'l','dl'],[1,'dl','cl'],[1,'cl','ml'],[1,'l','ml'],[2,'l','dl'],[3,'dl','ml'],[5,'cl','ml'],[2,'dl','cl'],[4,'l','cl'],[10,'dl','l'],[100,'ml','dl'],[10,'ml','cl']],[[2,'l','ml'],[5,'dl','ml'],[25,'cl','ml'],[500,'ml','dl'],[30,'cl','dl'],[200,'cl','l'],[1000,'ml','l'],[70,'cl','ml'],[40,'dl','l'],[600,'ml','cl'],[90,'cl','dl'],[8,'dl','cl']],[[1.5,'l','ml'],[0.5,'l','dl'],[250,'ml','cl'],[750,'ml','l'],[1.2,'l','cl'],[3.5,'dl','ml'],[125,'cl','l'],[0.25,'l','ml'],[2.5,'cl','ml'],[150,'ml','dl'],[45,'cl','l'],[2.25,'l','ml']]];function shuffle(arr){return arr.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}let level=0,round=[],qi=0,solved=false;function startQuiz(){round=shuffle(banks[level]).slice(0,10);qi=0;$('qDone').hidden=true;$('qBody').hidden=false;renderQ()}function renderQ(){solved=false;const [n,f,t]=round[qi],answer=convert(n,f,t);$('qProgress').textContent=`Aufgabe ${qi+1} von 10`;$('qBar').style.width=qi*10+'%';$('question').textContent=`${fmt(n)} ${f} = ? ${t}`;$('qFeedback').textContent='';$('next').hidden=true;$('hint').disabled=false;let opts=[answer];for(const v of [answer*10,answer/10,answer*2,answer+1,answer*100])if(v!==answer&&!opts.includes(v)&&opts.length<4)opts.push(v);$('choices').textContent='';for(const v of shuffle(opts)){const b=document.createElement('button');b.textContent=fmt(v)+' '+t;b.onclick=()=>{if(solved)return;if(v===answer){solved=true;b.classList.add('correct');award();$('qFeedback').textContent='Super! ⭐ '+fmt(n)+' '+f+' sind '+fmt(answer)+' '+t+'.';$('qBar').style.width=(qi+1)*10+'%';$('next').hidden=false;$('hint').disabled=true;[...$('choices').children].forEach(x=>x.disabled=true)}else{b.classList.add('wrong');b.disabled=true;$('qFeedback').textContent='Fast! Schau dir den Tipp an oder probiere nochmals.'}};$('choices').append(b)}}$('hint').onclick=()=>{const [n,f,t]=round[qi];let d=units.indexOf(t)-units.indexOf(f),steps=Math.abs(d);$('qFeedback').textContent=`Gehe ${steps} Schritt${steps===1?'':'e'} nach ${d>0?'rechts':'links'}: ${fmt(n)} ${d>0?'×':'÷'} ${10**steps}.`};$('next').onclick=()=>{if(!solved)return;qi++;if(qi===10){$('qBody').hidden=true;$('qDone').hidden=false;$('qProgress').textContent='10 von 10 gelöst!'}else renderQ()};$('again').onclick=startQuiz;document.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{level=Number(b.dataset.level);document.querySelectorAll('[data-level]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));startQuiz()});startQuiz();
-const missions=[[2,'dl'],[5,'cl'],[250,'ml'],[1,'l'],[3,'dl'],[125,'ml'],[75,'cl'],[404,'ml'],[9,'dl'],[63,'cl']];let mi=0,amount=0,target=0,gameWon=false;function resetGame(){let [n,u]=missions[mi%missions.length];target=convert(n,u,'ml');amount=0;gameWon=false;$('target').textContent='Mission: Fülle '+fmt(n)+' '+u;$('targetAmount').textContent=fmt(n)+' '+u;$('targetWater').style.height=target/10+'%';$('newTarget').hidden=true;$('empty').disabled=false;document.querySelectorAll('[data-pour]').forEach(b=>b.disabled=false);drawGame();$('gameFeedback').textContent='Wähle, wie viel Wasser du eingiessen möchtest.'}function drawGame(){$('gameWater').style.height=Math.min(100,amount/10)+'%';$('gameAmount').textContent=amount+' ml'}document.querySelectorAll('[data-pour]').forEach(b=>b.onclick=()=>{if(gameWon)return;let next=amount+Number(b.dataset.pour);if(next>1000){$('gameFeedback').textContent='Der Krug fasst nur 1 Liter! Leere ihn oder wähle eine kleinere Menge.';return}amount=next;drawGame();if(amount===target){gameWon=true;award();$('gameFeedback').textContent='Perfekt gefüllt! ⭐ '+amount+' ml ist genau richtig.';$('newTarget').hidden=false;$('empty').disabled=true;document.querySelectorAll('[data-pour]').forEach(x=>x.disabled=true)}else if(amount>target){$('gameFeedback').textContent='Ein bisschen zu viel. Leere den Krug und probiere es nochmals.'}else{$('gameFeedback').textContent='Es fehlen noch '+(target-amount)+' ml.'}});$('empty').onclick=()=>{if(!gameWon){amount=0;drawGame();$('gameFeedback').textContent='Der Krug ist wieder leer.'}};$('newTarget').onclick=()=>{if(gameWon){mi++;resetGame()}};resetGame();
+const banks=[[[1,'l','dl'],[1,'dl','cl'],[1,'cl','ml'],[1,'l','ml'],[2,'l','dl'],[3,'dl','ml'],[5,'cl','ml'],[2,'dl','cl'],[4,'l','cl'],[10,'dl','l'],[100,'ml','dl'],[10,'ml','cl']],[[2,'l','ml'],[5,'dl','ml'],[25,'cl','ml'],[500,'ml','dl'],[30,'cl','dl'],[200,'cl','l'],[1000,'ml','l'],[70,'cl','ml'],[40,'dl','l'],[600,'ml','cl'],[90,'cl','dl'],[8,'dl','cl']],[[1.5,'l','ml'],[0.5,'l','dl'],[250,'ml','cl'],[750,'ml','l'],[1.2,'l','cl'],[3.5,'dl','ml'],[125,'cl','l'],[0.25,'l','ml'],[2.5,'cl','ml'],[150,'ml','dl'],[45,'cl','l'],[2.25,'l','ml']]];function shuffle(arr){return arr.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}const missions=[[2,'dl'],[5,'cl'],[250,'ml'],[1,'l'],[3,'dl'],[125,'ml'],[75,'cl'],[404,'ml'],[9,'dl'],[63,'cl']];let mi=0,amount=0,target=0,gameWon=false;function resetGame(){let [n,u]=missions[mi%missions.length];target=convert(n,u,'ml');amount=0;gameWon=false;$('target').textContent='Mission: Fülle '+fmt(n)+' '+u;$('targetAmount').textContent=fmt(n)+' '+u;$('targetWater').style.height=target/10+'%';$('newTarget').hidden=true;$('empty').disabled=false;document.querySelectorAll('[data-pour]').forEach(b=>b.disabled=false);drawGame();$('gameFeedback').textContent='Wähle, wie viel Wasser du eingiessen möchtest.'}function drawGame(){$('gameWater').style.height=Math.min(100,amount/10)+'%';$('gameAmount').textContent=amount+' ml'}document.querySelectorAll('[data-pour]').forEach(b=>b.onclick=()=>{if(gameWon)return;let next=amount+Number(b.dataset.pour);if(next>1000){$('gameFeedback').textContent='Der Krug fasst nur 1 Liter! Leere ihn oder wähle eine kleinere Menge.';return}amount=next;drawGame();if(amount===target){gameWon=true;award();$('gameFeedback').textContent='Perfekt gefüllt! ⭐ '+amount+' ml ist genau richtig.';$('newTarget').hidden=false;$('empty').disabled=true;document.querySelectorAll('[data-pour]').forEach(x=>x.disabled=true)}else if(amount>target){$('gameFeedback').textContent='Ein bisschen zu viel. Leere den Krug und probiere es nochmals.'}else{$('gameFeedback').textContent='Es fehlen noch '+(target-amount)+' ml.'}});$('empty').onclick=()=>{if(!gameWon){amount=0;drawGame();$('gameFeedback').textContent='Der Krug ist wieder leer.'}};$('newTarget').onclick=()=>{if(gameWon){mi++;resetGame()}};resetGame();
+
+const el=(parent,tag,text='',cls='')=>{
+ const node=document.createElement(tag);node.textContent=text;node.className=cls;parent.append(node);return node
+};
+const button=(p,label,fn,css='secondary')=>{
+ const b=el(p,'button',label,css);b.type='button';b.onclick=fn;return b
+};
+function menu(id,labels,selected,fn){
+ const p=$(id);p.textContent='';
+ labels.forEach((t,i)=>button(p,t,()=>{if(i!==selected)fn(i)},'').setAttribute('aria-pressed',String(i===selected)))
+}
+function read(key){try{return JSON.parse(localStorage.getItem(key))||[]}catch(e){return []}}
+function storeList(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true}catch(e){$('warning').hidden=false;return false}}
+let topics=read('school-topics'),scores=read('school-scores'),topic=null,editing=null;
+const hero=document.querySelector('.hero'),intro=hero.querySelector('p').textContent;
+function shelf(){
+ const s=$('shelf');s.textContent='';
+ [null,...topics].forEach(t=>{
+  const row=el(s,'div');
+  button(row,t?'📗 '+t.name:'💧 Die Wasserwelt',()=>select(t),topic===t?'primary':'secondary');
+  if(t)button(row,'Ändern',()=>edit(t))
+ })
+}
+function openShelf(on){$('library').hidden=!on;$('topics').setAttribute('aria-expanded',String(on));shelf()}
+$('topics').onclick=()=>openShelf($('library').hidden);
+function addRow(card=['','']){
+ const row=el($('rows'),'fieldset');
+ ['Frage','Antwort'].forEach((t,i)=>{
+  const input=el(el(row,'label',t),'input');input.required=true;input.maxLength=i?60:100;input.value=card[i];input.placeholder=i?'z. B. 12':'z. B. 3 × 4'
+ });
+ button(row,'Karte entfernen',()=>row.remove())
+}
+function edit(t){
+ editing=t;$('editor').hidden=false;$('name').value=t?t.name:'';$('rows').textContent='';$('error').textContent='';
+ (t?t.cards:[['',''],['','']]).forEach(addRow);$('name').focus()
+}
+$('add').onclick=()=>edit(null);$('more').onclick=()=>addRow();$('cancel').onclick=()=>$('editor').hidden=true;
+$('editor').onsubmit=e=>{
+ e.preventDefault();
+ const name=$('name').value.trim(),cards=[...$('rows').children].map(row=>[...row.querySelectorAll('input')].map(x=>x.value.trim()));
+ if(!name||cards.length<2||cards.some(c=>!c[0]||!c[1])||[0,1].some(i=>new Set(cards.map(c=>c[i].toLowerCase())).size!==cards.length)){
+ $('error').textContent='Gib einen Namen und mindestens zwei Karten ein. Jede Frage und jede Antwort darf nur einmal vorkommen.';return}
+ const item={name,cards,id:Date.now()},list=editing?topics.map(t=>t===editing?item:t):[...topics,item];
+ if(storeList('school-topics',list)){topics=list;select(item)}
+};
+function select(t){
+ topic=t;openShelf(false);$('editor').hidden=true;
+ hero.querySelector('h1').textContent=t?t.name:'Die Wasserwelt';hero.querySelector('.drop').textContent=t?'📗':'💧';
+ hero.querySelector('.brand').textContent=t?'MEINE LERNKARTEN':'MISSION 01 · MENGEN';
+ hero.querySelector('p').textContent=t?t.cards.length+' Karten zum Entdecken. Schau dir die Frage an und rate, bevor du die Karte umdrehst.':intro;
+ document.querySelector('[aria-label="Schwierigkeit"]').hidden=!!t;
+ tab('learn');lesson(0);level=mode=kind=0;start();game(t?1:0);window.scrollTo(0,0)
+}
+function lesson(i){
+ menu('lessons',topic?[]:['💧 Grössen','🥛 Gläser','🍹 Rezept'],i,lesson);
+ const p=$('lab');p.textContent='';p.hidden=!topic&&!i;$('basic').hidden=!p.hidden;
+ if(topic){
+  let n=0;
+  function flip(back=false){
+   p.textContent='';const card=topic.cards[n];
+   el(p,'strong','Karte '+(n+1)+' von '+topic.cards.length);
+   el(p,'div',card[0],'equation');
+   if(back)el(p,'h2',card[1]);
+   button(p,back?'Nächste Karte →':'Umdrehen',()=>{if(back)n=(n+1)%topic.cards.length;flip(!back)},'primary')
+  }flip();return
+ }
+ if(!i)return;
+ const recipe=i===2;
+ el(p,'h2',recipe?'Mixe einen Fruchtpunsch!':'Wie viele Gläser sind ein Liter?');
+ el(p,'p',recipe?'Für ein Glas brauchst du 1 dl Saft und 1 dl Wasser. Wie viel brauchst du für deine Gäste?':'Ein kleines Glas fasst hier 1 dl. Verschiebe den Regler, um die Gläser zu füllen.');
+ const rack=el(p,'div','','glasses'),label=el(p,'strong'),slider=el(p,'input');
+ slider.type='range';slider.min=1;slider.max=recipe?5:10;slider.value=recipe?2:5;slider.setAttribute('aria-label','Anzahl Gläser');
+ const eq=el(p,'div','','equation'),note=el(p,'p');
+ slider.oninput=()=>{
+  const n=Number(slider.value);rack.textContent='';label.textContent=n+(n===1?' Glas':' Gläser');
+  for(let j=0;j<Number(slider.max);j++){const cup=el(rack,'i','',j<n?'on':'');if(recipe&&j<n)cup.style.background='linear-gradient(#fff 8%,#89ddff 8%,#89ddff 54%,#ffb53c 54%)'}
+  eq.textContent=recipe?n+' dl Saft + '+n+' dl Wasser = '+2*n+' dl':n+' dl = '+n*10+' cl = '+n*100+' ml';
+  note.textContent=recipe?'Das sind zusammen '+n*200+' ml Punsch.':n===10?'Geschafft! Alle zehn Gläser zusammen ergeben 1 Liter.':n===5?'Genau die Hälfte! 5 dl sind ein halber Liter.':'Bis zum ganzen Liter fehlen noch '+(10-n)+' dl.'
+ };slider.oninput()
+}
+let level=0,mode=0,kind=0,round=[],qi,results,review;
+const types=['Umrechnen','Alltag','Vergleichen'],levels=['Leicht','Mittel','Profi'];
+const levelBtns=[...document.querySelectorAll('[data-level]')];
+levelBtns.forEach((b,i)=>b.onclick=()=>{if(level!==i){level=i;start()}});
+const distinct=a=>[...new Set(a)];
+function numeric(q,n,u,why,step=1){
+ const a=fmt(n)+' '+u;
+ return {q,a,why,opts:distinct([n,n+step,Math.abs(n-step),n*10,n/10,n+step*2,n+step*3].map(x=>fmt(x)+' '+u)).slice(0,4)}
+}
+function items(){
+ if(topic)return topic.cards.map(([q,a])=>({q,a,why:'Die Lösung beginnt mit „'+a[0]+'“.',opts:[a,...shuffle(topic.cards.map(x=>x[1]).filter(x=>x!==a)).slice(0,3)]}));
+ if(!kind)return banks[level].map(([n,f,t])=>{
+  const d=units.indexOf(t)-units.indexOf(f);
+  return numeric(fmt(n)+' '+f+' = ? '+t,convert(n,f,t),t,'Gehe '+Math.abs(d)+' Schritt'+(Math.abs(d)>1?'e':'')+(d>0?' nach rechts. Multipliziere mit ':' nach links. Teile durch ')+10**Math.abs(d)+'.')
+ });
+ return Array.from({length:12},(_,i)=>{
+  const n=1+i%4,v=[100,150,225][level]+Math.floor(i/4)*[100,50,25][level];
+  if(kind===2){
+   const m=v+(i%3-1)*[100,50,25][level],x=fmt(v/100)+' dl',y=m+' ml';
+   return {q:'Wo ist mehr drin? '+x+' oder '+y+'?',a:v===m?'Gleich viel':v>m?x:y,opts:[x,y,'Gleich viel'],why:x+' sind '+v+' ml. Vergleiche '+v+' mit '+m+'.'}
+  }
+  const total=[1000,1500,2000][level];
+  if(i%3===0)return numeric('🥛 Du füllst '+(n+1)+' Gläser mit je '+v+' ml. Wie viel ist das zusammen?',(n+1)*v,'ml','Zähle '+(n+1)+' Mal '+v+' ml zusammen.',50);
+  if(i%3===1)return numeric('🍋 Im Krug sind '+fmt(total/1000)+' l. Du trinkst '+v+' ml. Was bleibt übrig?',total-v,'ml','Im Krug waren '+total+' ml. Ziehe '+v+' ml ab.',100);
+  return numeric('🍓 Du mischst '+n+' dl Saft mit '+v+' ml Wasser. Wie viel hast du jetzt?',n*100+v,'ml',n+' dl sind '+n*100+' ml. Zähle das Wasser dazu.',50)
+ })
+}
+function scope(){return [topic?topic.id:'water',level,kind].join('-')}
+function ranking(){
+ const p=$('table');p.textContent='';
+ const best=scores.filter(s=>s.key===scope()).sort((a,b)=>b.ok-a.ok||b.time-a.time).slice(0,5);
+ el(p,'p','Beste Prüfungen · '+(topic?topic.name:types[kind]+' · '+levels[level]),'sub');
+ if(!best.length)el(p,'p','Deine erste fertige Prüfung bekommt hier einen Platz.');
+ best.forEach((s,i)=>el(p,'div',(['🥇','🥈','🥉','4.','5.'][i])+' '+s.ok+'/'+s.total+' richtig · '+(s.total-s.ok)+' falsch · '+new Date(s.time).toLocaleDateString('de-CH'),'line'))
+}
+function start(retry=null){
+ review=!!retry;if(review)mode=0;
+ menu('modes',['💡 Training','🏆 Prüfung'],mode,i=>{mode=i;start()});
+ menu('types',topic?[]:types,kind,i=>{kind=i;start()});
+ levelBtns.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level)));
+ round=retry||shuffle(items()).slice(0,10);qi=0;results=[];
+ $('rules').textContent=review?'Übe die kniffligen Aufgaben nochmals.':mode?'Eine Antwort pro Aufgabe. Deine Prüfung zählt für die Rangliste.':'Probiere so oft du willst. Wir zählen den ersten Versuch.';
+ $('qDone').hidden=true;$('qBody').hidden=false;$('scores').open=false;ranking();renderQ()
+}
+function counts(){
+ const right=results.filter(x=>x.ok).length;
+ $('counts').textContent='✓ '+right+' richtig   ·   ✗ '+(results.length-right)+' falsch';
+ return right
+}
+function renderQ(){
+ const item=round[qi],next=$('next'),feedback=$('qFeedback'),choices=$('choices');let locked=false;
+ counts();$('qProgress').textContent='Aufgabe '+(qi+1)+' von '+round.length;$('qBar').style.width=qi/round.length*100+'%';
+ $('question').textContent=item.q;choices.textContent='';feedback.textContent='';
+ next.hidden=true;next.textContent=qi+1===round.length?'Ergebnis →':'Weiter →';
+ $('hint').hidden=!!mode;$('hint').onclick=()=>feedback.textContent=item.why;
+ shuffle(item.opts).forEach(value=>{
+  const b=button(choices,value,()=>{
+   if(locked)return;
+   const ok=value===item.a;
+   if(results.length===qi)results.push({item,ok,value});
+   counts();b.disabled=true;b.className=ok?'correct':'wrong';
+   if(!mode&&!ok){feedback.textContent='Versuch es nochmals! '+item.why;return}
+   locked=true;if(ok)award();
+   for(const x of choices.children){x.disabled=true;if(x.textContent===item.a)x.className='correct'}
+   feedback.textContent=(ok?'⭐ Geschafft! ':'Die richtige Antwort ist '+item.a+'. ')+(topic?'':item.why);
+   $('qBar').style.width=(qi+1)/round.length*100+'%';$('hint').hidden=true;next.hidden=false
+  },'')
+ });
+ next.onclick=()=>{if(!locked)return;locked=false;if(++qi===round.length)finish();else renderQ()}
+}
+function finish(){
+ const ok=counts(),total=round.length,miss=results.filter(r=>!r.ok),p=$('qDone');
+ $('qBody').hidden=true;$('qProgress').textContent='Runde beendet';p.hidden=false;p.textContent='';
+ if(mode){scores.unshift({key:scope(),ok,total,time:Date.now()});scores=scores.slice(0,500);storeList('school-scores',scores);ranking()}
+ el(p,'div',(ok===total?'🏆 Perfekt! ':ok*2>=total?'🌟 Gut gemacht! ':'🌱 Bleib dran! ')+ok+' von '+total+' · '+Math.round(ok/total*100)+'%','equation');
+ if(miss.length){
+  button(p,'Fehler nochmals üben',()=>start(miss.map(r=>r.item)),'primary');
+  miss.forEach(r=>{const card=el(p,'div','','tip');el(card,'strong',r.item.q);el(card,'div','Deine Wahl war '+r.value+'. Richtig ist '+r.item.a+'.')})
+ }
+ button(p,'Neue Runde',()=>start(),'secondary');if(mode)$('scores').open=true
+}
+function game(i){
+ const p=$('extra');p.textContent='';$('jug').hidden=i!==0;p.hidden=i===0;
+ menu('games',topic?[]:['🧪 Krugspiel','🪸 Paare','🐢 Reihenfolge','🐠 Fischfang'],i,game);
+ if(i===0)return;
+ const h=el(p,'h3'),msg=el(p,'p','','stage'),area=el(p,'div','','choices');
+ msg.setAttribute('aria-live','polite');
+ function win(text){award();msg.textContent='⭐ '+text;button(p,'Noch einmal spielen',()=>game(i),'primary')}
+ if(i===1){
+  h.textContent='Finde die Paare!';msg.textContent=topic?'Finde die Frage und die passende Antwort.':'Welche zwei Karten zeigen gleich viel Wasser?';
+  const pairs=shuffle(topic?topic.cards:[['1 l','1000 ml'],['5 dl','500 ml'],['2 dl','200 ml'],['1 cl','10 ml'],['3 cl','30 ml'],['75 cl','750 ml'],['4 dl','40 cl'],['1 dl','100 ml']]).slice(0,6);
+  area.className='deck';let open=null,found=0,turns=0,busy=false;
+  const cards=[];pairs.forEach((pair,id)=>pair.forEach((v,k)=>cards.push({v:topic?(k?'Antwort · ':'Frage · ')+v:v,id})));
+  shuffle(cards).forEach(({v,id},k)=>{
+   const b=button(area,'🐚',()=>{
+    if(busy||b.disabled||(open&&open.b===b))return;
+    b.textContent=v;b.className='face';b.setAttribute('aria-label',v);
+    if(!open){open={b,id};return}
+    const last=open;open=null;turns++;
+    if(id===last.id){
+     for(const x of [b,last.b]){x.disabled=true;x.classList.add('matched')}
+     if(++found===pairs.length)win('Alle Paare in '+turns+' Zügen gefunden!');
+     else msg.textContent='Super! '+found+' von '+pairs.length+' Paaren.'
+    }else{
+     busy=true;msg.textContent='Schau noch einmal hin. Diese beiden gehören nicht zusammen.';
+     const hide=button(p,'Karten umdrehen',()=>{for(const x of [b,last.b]){x.className='';x.textContent='🐚';x.setAttribute('aria-label',x.title)}busy=false;hide.remove();msg.textContent='Finde das nächste Paar!'},'primary');
+     msg.append(hide)
+    }
+   },'');b.title='Karte '+(k+1);b.setAttribute('aria-label',b.title)
+  });return
+ }
+ const pool=[['1 cl',10],['50 ml',50],['1 dl',100],['15 cl',150],['2 dl',200],['25 cl',250],['4 dl',400],['500 ml',500],['75 cl',750],['9 dl',900],['1 l',1000]];
+ if(i===2){
+  h.textContent='Hilf der Schildkröte ans Meer!';msg.textContent='Tippe von der kleinsten bis zur grössten Menge.';
+  const path=el(p,'div','🐢 · · · · · 🌊','equation'),set=shuffle(pool).slice(0,5),order=set.slice().sort((a,b)=>a[1]-b[1]);let n=0;
+  set.forEach(([v,m])=>{const tile=button(area,v,()=>{
+   if(m!==order[n][1]){msg.textContent=v+' sind '+m+' ml. Es gibt noch eine kleinere Menge.';return}
+   tile.className='correct';tile.disabled=true;n++;path.textContent='🐾 '.repeat(n)+'🐢 '+'· '.repeat(5-n)+'🌊';
+   if(n===5)win('Ab ins Meer!');else msg.textContent='Genau! Welche Menge kommt als Nächstes?'
+  },'')})
+ }else{
+  h.textContent='Fange fünf Fische!';let n=0;
+  const pond=el(p,'div','🌊','equation'),tasks=shuffle(pool).slice(0,5);
+  function fish(){
+   area.textContent='';const [v,m]=tasks[n];msg.textContent='Welcher Fisch trägt gleich viel wie '+v+'?';
+   shuffle([tasks[n],...shuffle(pool.filter(x=>x[1]!==m)).slice(0,3)]).forEach(([x,y])=>{
+    const tile=button(area,'🐠 '+(v.endsWith(' ml')?fmt(y/10)+' cl':y+' ml'),()=>{
+     if(m!==y){tile.disabled=true;tile.className='wrong';msg.textContent='Suche weiter! '+v+' sind '+m+' ml. 1 cl sind 10 ml.';return}
+     pond.textContent='🐠 '.repeat(++n);if(n===5){area.textContent='';win('Dein Aquarium ist voll!')}else fish()
+    },'')
+   })
+  }fish()
+ }
+}
+lesson(0);start();game(0);shelf()
+let stepIndex=0;
+$('step').onclick=()=>{
+ stepIndex=(stepIndex+1)%3;
+ $('steps').textContent=['2 dl','2 × 10 = 20 cl','20 × 10 = 200 ml'][stepIndex];
+ $('step').textContent=['Erster Schritt →','Noch ein Schritt →','Noch einmal ↺'][stepIndex]
+}
 </script></body></html>
